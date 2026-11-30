@@ -1,4 +1,4 @@
-If you import the same data with the same rules, you should get the same shelf we did. This page lists our exact inputs and the numbers to compare against.
+If you import the same data and use the default shelf profile, you should get the same shelf we did. This page lists our exact inputs and the numbers to compare against.
 
 ## Our reference inputs
 
@@ -6,11 +6,11 @@ If you import the same data with the same rules, you should get the same shelf w
 |---|---|
 | GCD SQLite dump | dated November 29, 2026 |
 | Marvel Database "current pages" dump | dated November 27, 2026 |
-| Rules | as described on [[Shelf Rules]] and [[Release Dates]] (research round 12) |
+| Rules | the default shelf profile, described on [[My Shelf]], and [[Release Dates]] (research round 12) |
 
 ## Reference numbers
 
-Books on the shelf for 1990–2026, and the share with a date (including "uncertain" dates):
+Books on the default shelf for 1990–2026, and the share with a date (including "uncertain" dates):
 
 | Group | Books | Dated |
 |---|---|---|

@@ -2,7 +2,8 @@
 
 - [[Home]]
 - [[Data Sources]]
-- [[Shelf Rules]]
+- [[Tailoring Your Shelf]]
+- [[My Shelf]]
 - [[Release Dates]]
 - [[How Release Dates Were Rebuilt]]
 - [[Reproducing the Results]]

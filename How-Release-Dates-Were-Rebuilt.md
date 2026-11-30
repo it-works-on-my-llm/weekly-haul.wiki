@@ -2,7 +2,7 @@
 
 Pull List does one thing: you pick a week, and it shows you what came out. For most years that works. But the first time I scrolled to early 1999, the Marvel side of the shelf looked half empty. A typical week showed about five Marvel books. It should have been fifteen or twenty.
 
-This page is the story of how I fixed that: the sources I used, the APIs that didn't help, how I checked the results, and the rules that came out of it. The short version of the rules lives on [[Shelf Rules]] and [[Release Dates]]. If you want to check my numbers against your own import, see [[Reproducing the Results]].
+This page is the story of how I fixed that: the sources I used, the APIs that didn't help, how I checked the results, and the rules that came out of it. The short version of the rules lives on [[My Shelf]] and [[Release Dates]]. If you want to check my numbers against your own import, see [[Reproducing the Results]].
 
 ## Cover dates lie (on purpose)
 
@@ -32,7 +32,7 @@ Here's the whole pipeline I ended up with, before I get into how I got there:
 flowchart LR
     GCD[(GCD dump<br/>you download)] --> Shelf
     MDB[(Marvel Database dump<br/>optional, you download)] --> Dates
-    Shelf[Shelf rules:<br/>keep story comics only] --> Dates[Date chain:<br/>pick the best date]
+    Shelf[Labels and my shelf profile:<br/>show story comics] --> Dates[Date chain:<br/>pick the best date]
     Dates --> App[Weekly shelf<br/>in the app]
     CV([Comic Vine / Metron APIs<br/>your own keys]) -.covers only.-> App
 ```
@@ -91,14 +91,14 @@ After the wiki, about 840 Marvel issues from 1999–2006 were still undated, so 
 
 The samples were full of things like a JC Penney "Vintage Pack" reprint, a facsimile edition, a $1 "Marvel's Greatest Comics" reprint, a promotional comic given away with acne pads, and a handbook of character profiles. In the first sample of ten, only two were new stories.
 
-Nobody picking a week to read through on Marvel Unlimited wants those on the shelf. So I wrote down a rule for what belongs there: **comics people read as stories**. That means priced single issues and collected editions, in English, with new story content. Then I applied it in rounds, with a fresh random sample after each one.
+Nobody picking a week to read through on Marvel Unlimited wants those on the shelf. So I wrote down a rule for what belongs there: **comics people read as stories**. That means priced single issues and collected editions, in English, with new story content. Then I applied it in rounds, with a fresh random sample after each one. In the app, these rules became labels plus the default shelf profile: nothing is deleted, and anyone can show what I hide (see [[Tailoring Your Shelf]]).
 
 ```mermaid
 flowchart TD
     A[Every DC and Marvel issue in GCD] --> B{Priced, in English,<br/>sold in shops?}
-    B -- no --> X[Left out:<br/>free promos, store exclusives,<br/>catalogs, foreign editions]
+    B -- no --> X[Hidden by default:<br/>free promos, store exclusives,<br/>catalogs, foreign editions]
     B -- yes --> C{Has a new story?}
-    C -- no --> Y[Left out:<br/>reprint editions, handbooks,<br/>pin-up books, magazines]
+    C -- no --> Y[Hidden by default:<br/>reprint editions, handbooks,<br/>pin-up books, magazines]
     C -- yes --> S[On the shelf]
 ```
 

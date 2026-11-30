@@ -7,7 +7,8 @@ This wiki explains that work, so you can understand where the dates come from an
 ## Pages
 
 - **[[Data Sources]]**: what you download, where from, and the licenses
-- **[[Shelf Rules]]**: what counts as a comic on the shelf, and what's left out
+- **[[Tailoring Your Shelf]]**: choose what shows on your shelf, from story comics only to everything in your data
+- **[[My Shelf]]**: the choices I use, which are the app's default
 - **[[Release Dates]]**: how each issue gets its date, and what the "uncertain" and "estimated" badges mean
 - **[[How Release Dates Were Rebuilt]]**: the research, step by step, with the numbers
 - **[[Reproducing the Results]]**: the exact inputs and reference numbers to compare against
